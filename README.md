@@ -14,15 +14,15 @@
 </p>
 
 <p align="center">
-  Challenge projects from <em>Programming in Objective-C</em> by Big Nerd Ranch.<br>
-  Chapter-by-chapter exercises covering the full Objective-C language and Cocoa fundamentals.
+  Challenge projects from <em>Objective-C Programming: The Big Nerd Ranch Guide</em>.<br>
+  Exercises covering the full Objective-C language and Cocoa fundamentals.
 </p>
 
 ---
 
 ## About
 
-This repository contains solutions to the end-of-chapter challenges from the Big Nerd Ranch *Objective-C Programming* book. Each project is self-contained and organized by chapter, progressing from language basics through memory management, collections, blocks, and Cocoa design patterns.
+This repository contains solutions to the end-of-chapter challenges from the Big Nerd Ranch *Objective-C Programming* book. Each project is self-contained in a folder named after its exercise, progressing from language basics through memory management, collections, blocks, and Cocoa design patterns.
 
 <br>
 
@@ -30,10 +30,15 @@ This repository contains solutions to the end-of-chapter challenges from the Big
 
 ```
 ObjC_Book_Projects/
-├── Ch01_*/          Introductory concepts
-├── Ch02_*/          Variables, types, and expressions
-├── ...              Chapter projects follow book order
-└── ChNN_*/          Final chapters
+├── BeerSong/, Triangle/, Turkey/, ...    C basics: functions, variables, loops
+├── PBR - */                              Pass-by-reference
+├── Buffers & The Heap*/                  Structs and heap memory
+├── ObjC_NSString/, ObjC_NSArray_*/, ...  Foundation classes and collections
+├── ObjC_CLASSES_*/, ObjC_CATEGORIES_*/   Classes and categories
+├── ObjC_Blocks_*/, ObjC_Callbacks/       Blocks and callbacks
+├── GUI_iOS_iTahDoodle/                   iOS app
+├── GUI_MacOS-Cocoa_TahDoodle/            macOS Cocoa app
+└── __Code Missing Templates/             Xcode project templates
 ```
 
 <br>
@@ -60,11 +65,11 @@ ObjC_Book_Projects/
 
 ```bash
 # Open in Xcode
-open ChXX_ProjectName/ChXX_ProjectName.xcodeproj
+open BeerSong/BeerSong.xcodeproj
 
 # Or build from the command line
-xcodebuild -project ChXX_ProjectName.xcodeproj \
-           -scheme ChXX_ProjectName build
+xcodebuild -project BeerSong/BeerSong.xcodeproj \
+           -target BeerSong build
 ```
 
 </td>
